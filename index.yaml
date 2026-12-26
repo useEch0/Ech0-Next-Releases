@@ -1,0 +1,40 @@
+apiVersion: v1
+entries:
+  ech0:
+  - annotations:
+      artifacthub.io/images: |
+        - name: ech0
+          image: ghcr.io/useech0/ech0-next:1.0.0
+          platforms:
+            - linux/amd64
+            - linux/arm64
+      artifacthub.io/links: |
+        - name: Website
+          url: https://ech0.app/
+        - name: Documentation
+          url: https://ech0.app/docs
+    apiVersion: v2
+    appVersion: 0.0.0
+    created: "2026-12-26T21:12:56.300557+08:00"
+    description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
+      platform shipped as a single binary.
+    digest: 183c556c336853f6c6e2423cccc9b7e0a00e7010216634b8541074554b94ecaf
+    home: https://ech0.app/
+    icon: https://ech0.app/logo.svg
+    keywords:
+    - ech0
+    - microblog
+    - blog
+    - timeline
+    - self-hosted
+    - notes
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - name: lin-snow
+      url: https://github.com/lin-snow
+    name: ech0
+    type: application
+    urls:
+    - https://useech0.github.io/Ech0-Next-Releases/ech0-0.0.0.tgz
+    version: 0.0.0
+generated: "2026-12-26T21:12:56.298961+08:00"
