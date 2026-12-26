@@ -14,11 +14,11 @@ entries:
         - name: Documentation
           url: https://ech0.app/docs
     apiVersion: v2
-    appVersion: 0.0.0
-    created: "2026-12-26T21:12:56.300557+08:00"
+    appVersion: 0.1.0
+    created: "2026-12-26T21:14:16.040446+08:00"
     description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
       platform shipped as a single binary.
-    digest: 183c556c336853f6c6e2423cccc9b7e0a00e7010216634b8541074554b94ecaf
+    digest: c37ec3d67628e3889d13139fcec23f55767f00ae01e43a02f9751fa906aa2ec5
     home: https://ech0.app/
     icon: https://ech0.app/logo.svg
     keywords:
@@ -35,6 +35,6 @@ entries:
     name: ech0
     type: application
     urls:
-    - https://useech0.github.io/Ech0-Next-Releases/ech0-0.0.0.tgz
-    version: 0.0.0
-generated: "2026-12-26T21:12:56.298961+08:00"
+    - https://useech0.github.io/Ech0-Next-Releases/ech0-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-12-26T21:14:16.040101+08:00"
