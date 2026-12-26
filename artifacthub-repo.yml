@@ -1,0 +1,12 @@
+# Artifact Hub repository metadata. `release-helm.yml` injects the new
+# repository ID from the GitHub repository variable ARTIFACT_HUB_REPOSITORY_ID
+# and publishes this file to the root of gh-pages at
+# https://useech0.github.io/Ech0-Next-Releases/artifacthub-repo.yml — Artifact Hub reads it on
+# every rescan and uses `repositoryID` to grant the "Verified publisher" badge to
+# the owners listed below. Reference:
+# https://artifacthub.io/docs/topics/repositories/#verified-publisher
+# Never reuse the legacy lin-snow/Ech0 repository ID.
+repositoryID: b504c767-aee9-44f8-be7e-9936830d145c
+owners:
+  - name: lin-snow
+    email: l1nsn0w@qq.com
