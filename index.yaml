@@ -4,6 +4,42 @@ entries:
   - annotations:
       artifacthub.io/images: |
         - name: ech0
+          image: ghcr.io/useech0/ech0-next:1.2.2
+          platforms:
+            - linux/amd64
+            - linux/arm64
+      artifacthub.io/links: |
+        - name: Website
+          url: https://ech0.app/
+        - name: Documentation
+          url: https://ech0.app/docs
+    apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-29T06:46:56.305025947Z"
+    description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
+      platform shipped as a single binary.
+    digest: 9adac96ce95d344d8bcc2ae02a59659043e74a2b39a2ff1eca8ce00ef53c3b8e
+    home: https://ech0.app/
+    icon: https://ech0.app/logo.svg
+    keywords:
+    - ech0
+    - microblog
+    - blog
+    - timeline
+    - self-hosted
+    - notes
+    kubeVersion: '>=1.23.0-0'
+    maintainers:
+    - name: lin-snow
+      url: https://github.com/lin-snow
+    name: ech0
+    type: application
+    urls:
+    - https://useech0.github.io/Ech0-Next-Releases/ech0-1.2.2.tgz
+    version: 1.2.2
+  - annotations:
+      artifacthub.io/images: |
+        - name: ech0
           image: ghcr.io/useech0/ech0-next:1.2.1
           platforms:
             - linux/amd64
@@ -15,7 +51,7 @@ entries:
           url: https://ech0.app/docs
     apiVersion: v2
     appVersion: 1.2.1
-    created: "2026-12-28T10:10:37.233635575Z"
+    created: "2026-12-29T06:46:56.304457786Z"
     description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
       platform shipped as a single binary.
     digest: a462ddc965d823a348a24535098cc1538d319259006adfe88812153154bb4ad1
@@ -51,7 +87,7 @@ entries:
           url: https://ech0.app/docs
     apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-28T10:10:37.23317645Z"
+    created: "2026-12-29T06:46:56.303871651Z"
     description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
       platform shipped as a single binary.
     digest: ca319e3e368e35dbd3f34fc9b19b0bedb947cc819643eee8f999d66e218fc676
@@ -87,7 +123,7 @@ entries:
           url: https://ech0.app/docs
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-28T10:10:37.232575152Z"
+    created: "2026-12-29T06:46:56.303176235Z"
     description: Ech0 is a self-hosted, lightweight personal microblog (timeline)
       platform shipped as a single binary.
     digest: 5758484edab3e107d771886e7e22d84b8df7056de60e3bf9491ffc5ac69685fd
@@ -109,4 +145,4 @@ entries:
     urls:
     - https://useech0.github.io/Ech0-Next-Releases/ech0-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-28T10:10:37.23191074Z"
+generated: "2026-12-29T06:46:56.302134426Z"
